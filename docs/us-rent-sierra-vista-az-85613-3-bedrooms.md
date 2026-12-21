@@ -1,0 +1,12 @@
+# 21 3-Bedroom Homes for Rent in ZIP 85613 (Sierra Vista area)
+
+> 3-Bedroom Homes for Rent in ZIP 85613 (Sierra Vista area): 21 listings, from $1,000. Median $1,475/mo. Prices in USD per month. Figures from active…
+
+## What the data shows
+
+1. What is the median rent of 3-bedroom homes for rent in ZIP 85613 (Sierra Vista area)? There are 21 3-bedroom homes for rent in ZIP 85613 (Sierra Vista area) today. The median rent is $1,475 per month; 8 in 10 are between $1,075 and $2,049.
+2. How many 3-bedroom homes for rent in ZIP 85613 (Sierra Vista area) are there? 21 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/sierra-vista-az/85613/3-bedrooms](https://www.aptologia.com/us/rent/sierra-vista-az/85613/3-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
